@@ -1,0 +1,39 @@
+{
+  "name": "inclusive-learning-platform",
+  "version": "1.0.0",
+  "description": "AI-powered inclusive learning platform for students with visual, hearing impairments and autism",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "dev:admin": "vite --mode admin",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.92.7",
+    "@react-three/fiber": "^8.15.12",
+    "openai": "^6.10.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.0",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.27",
+    "@types/react-dom": "^18.0.10",
+    "@vitejs/plugin-react": "^3.1.0",
+    "eslint": "^8.35.0",
+    "eslint-plugin-jsx-a11y": "^6.7.1",
+    "vite": "^4.1.0"
+  },
+  "keywords": [
+    "accessibility",
+    "inclusive",
+    "learning",
+    "AI",
+    "education"
+  ],
+  "author": "Inclusive Learning Team",
+  "license": "MIT"
+}

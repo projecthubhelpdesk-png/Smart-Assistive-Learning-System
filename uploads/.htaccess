@@ -1,0 +1,11 @@
+# Enable CORS for video files
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+    Header set Access-Control-Allow-Headers "Content-Type"
+</IfModule>
+
+# Allow video file types
+<FilesMatch "\.(mp4|webm|avi|mov|mkv)$">
+    Header set Access-Control-Allow-Origin "*"
+</FilesMatch>

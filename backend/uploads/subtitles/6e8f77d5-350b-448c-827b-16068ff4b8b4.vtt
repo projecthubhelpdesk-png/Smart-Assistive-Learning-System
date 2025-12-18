@@ -1,0 +1,12 @@
+WEBVTT
+
+STYLE
+::cue {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 1.2em;
+  line-height: 1.4;
+  padding: 0.5em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
